@@ -1,2 +1,79 @@
-node_module
-env
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+pids/
+*.pid
+
+# Build / output
+dist/
+build/
+coverage/
+.nyc_output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Debug and profiling
+/.vscode/*
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+
+# Mac icon
+Icon?
+
+# Misc
+.DS_Store?
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+.env.docker
+
+# Lock files (optional: include if you want to ignore lockfiles)
+# package-lock.json
+# yarn.lock
+
+# npm pack
+*.tgz
+
+# Temporary files
+tmp/
+temp/
+
+# Local database files (if any)
+*.sqlite
+*.db
+
+# Optional: ignore IDE-specific folders for JetBrains
+/.idea/
+
+# Optional: ignore coverage reports
+coverage/
